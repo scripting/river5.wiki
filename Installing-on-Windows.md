@@ -3,7 +3,7 @@ These instructions have been verified with the following versions of software. I
 
 * Windows 10 Pro 64-bit, Windows Server 2008 R2 (reported by John Rigdon)
 * Nodejs v4.3.0 / npm 2.14.3
-* River5 v0.43i
+* River5 v0.43i, v044a
 
 ### Find Your Command Prompt
 
