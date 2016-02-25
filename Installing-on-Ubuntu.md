@@ -11,9 +11,11 @@ These instructions have been verified with the following versions of hardware an
 - CloudAtCostServer with: 
 	- 1 CPU, 512 MB RAM, 10 GB Disk
 	- 4 CPUs, 3 GB RAM, 40 GB Disk
-- Ubuntu: 14.04.1-LTS-64bit
-- Nodejs: 4.3.0 / npm 2.14.12
-- River5: v0.43j
+- Desktop with:
+	- 1 Intel i7 CPU, 16 GB RAM, 1 TB Disk
+- Ubuntu: 14.04.1-LTS-64bit, 15.10 LTS 32 bit
+- Nodejs: 4.3.0 / npm 2.14.12, 4.3.1 / 2.14.12
+- River5: v0.43j, v0.44a
 - Forever: 0.15.1
 
 
