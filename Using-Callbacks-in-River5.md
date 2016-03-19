@@ -23,7 +23,7 @@ To run the script, launch River5. It should create a callbacks folder and an add
 
 Save a copy of this script in the addToRiver sub-folder, then wait until some new items come in.
 
-Look in the file localstorage.json in the data folder within the River5 folder (this is described more in the next section). You should see some data. Here's a link to example data from running the script for a few hours.
+Look in the file localstorage.json in the data folder within the River5 folder (this is described more in the next section). You should see some data. Here's a link to [example data](https://gist.github.com/scripting/1295c94547e76eef3b06) from running the script for a few hours.
 
 # localStorage.json
 
