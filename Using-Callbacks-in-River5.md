@@ -158,7 +158,7 @@ Now that the script is working, make sure to remove the first line of code added
 thisFeed.stories [thisFeed.stories.length] = itemFromRiver;  // New line
 ```
 
-Here is a link to the final [user script](https://gist.github.com/andysylvester/32d5e48822825588904e) from this example. You can see an example of a river using this script at [Full Blast News](http://fullblastnews.com/#section-pictures).
+Here is a link to the final [user script](https://gist.github.com/andysylvester/32d5e48822825588904e) from this example. You can see an example of a river using this script by going to [Full Blast News](http://fullblastnews.com) and clicking on the Pictures link at the top of the page.
 
 # Final Notes
 
