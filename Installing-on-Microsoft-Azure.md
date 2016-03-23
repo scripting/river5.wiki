@@ -1,11 +1,3 @@
-**You'll Need A Server**
-
-Running a server obviously requires you to _have_ a server, right?  Not necessarily - this is the age of the "cloud" and you can run your server "in the cloud" without having to buy it and maintain it.  The "cloud" is just a trendy term for using someone else's computers for your own stuff.  In this case someone else's computers will be Microsoft's Azure service and your own stuff will be River 5. 
-
-_Wait - Microsoft is evil and proprietary isn't it?._
-
-This [is not the same old](http://fortune.com/2016/02/17/red-hat-linux-on-microsoft-azure/) [Microsoft](https://github.com/Microsoft). Azure supports several operating systems (not just Windows) and open source tools. Many Microsoft products and frameworks are now open source and [available on Git](https://github.com/Microsoft).
-
 **Step One: Get an Azure subscription**
 
 This is the easiest step.  Best of all it will enable you to explore the range of services and capabilities available in Azure once you're more comfortable with it.  Signing up is easy.  You'll even get $200 to spend so it won't cost you anything to set up your River5 server.  [Now go get signed up](https://azure.microsoft.com/en-us/pricing/free-trial/) and come back here when you're ready.
