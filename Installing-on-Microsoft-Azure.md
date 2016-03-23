@@ -34,7 +34,8 @@ Now we need to select the size of our server.  There are many server sizes avail
 
 [![Click for a larger view](http://www.evdemon.org/file/4375dbcc87e9c15eb94c808df2c40202)](http://www.evdemon.org/file/4375dbcc87e9c15eb94c808df2c40202)
 
-Server sizes are identified by a letter/number combination but you can also see each the specifications associated with each server size.  For this exercise we're going to pick the simplest server available: the **A0**.  Scroll down the list until you locate the A0 then click on it.  (Note: You'll see an estimated monthly cost for the server. You received a free $200 credit when you signed up so going through this exercise is free for you.)
+Server sizes are identified by a letter/number combination but you can also see each the specifications associated with each server size.  For this exercise we're going to pick the simplest server available: the **A0**.  Scroll down the list until you locate the A0 then click on it. (Note: You'll see an estimated monthly cost for the server. You received a free $200 credit when you signed up so going through this exercise is free for you.)
+_**Make sure you choose the A0 Basic server, not the A0 Standard server (which is more expensive)._**_
 
 Now click the **Select** button.
 
