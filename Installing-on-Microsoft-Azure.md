@@ -171,7 +171,7 @@ You can also close the window for your server. It's ready to use!
 
 **Next Steps**
 
-You can now access your River from anywhere using the URL you noted previously (mine is at [http://river5.northcentralus.cloudapp.azure.com:1337](http://river5.northcentralus.cloudapp.azure.com:1337)).
+You can now access your River from anywhere using the URL you noted previously (e.g.  [http://river5.northcentralus.cloudapp.azure.com:1337](http://river5.northcentralus.cloudapp.azure.com:1337)).
 
 See [Dave's post](https://github.com/scripting/river5) for directions on configuring your own specific news feeds and other options. Pretty much everything is configurable.
 
