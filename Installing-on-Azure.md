@@ -141,14 +141,14 @@ Open the Edge browser (on your server) and navigate to [http://localhost:1337](h
 
 You can set up River5 to automatically start in case your sever ever gets rebooted. This can be helpful in case of unexpected outages or restarts. First, create a simple batch file to run River5 by copying these commands and saving them into a file named run.cmd (note that you'll have to change the location of the River5 files if it differs from C:\tools\river5):
 
-@echo off
-cd \
-cd C:\tools\river5
-set NodePackagesPath=C:\tools\river5\node_modules 
-set Path=C:\tools\river5;C:\tools\river5\node_modules\.bin;%PATH%
-set Path=%NodePackagesPath%;%PATH%
-set NODE_PATH=%NodePackagesPath%\node_modules;%NODE_PATH%
-node.exe river5.js
+@echo off   
+cd \    
+cd C:\tools\river5    
+set NodePackagesPath=C:\tools\river5\node_modules     
+set Path=C:\tools\river5;C:\tools\river5\node_modules\.bin;%PATH%     
+set Path=%NodePackagesPath%;%PATH%      
+set NODE_PATH=%NodePackagesPath%\node_modules;%NODE_PATH%      
+node.exe river5.js     
 
 Hold down the Windows key and press **R** to open the Run prompt.  Type **regedit** and press ENTER to open the Registry Editor.  The Registry is a special configuration that Windows uses to store information about the various programs you have installed.
 
